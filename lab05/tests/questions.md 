@@ -1,0 +1,21 @@
+
+# Lab 05 Test Questions
+
+## Questions Answerable from One Document
+
+1. What time does the clinic open on Saturday? (`opening_hours.md`)
+2. How can I book an appointment? (`appointments_and_visits.md`)
+3. What is the format of an NHIS number? (`nhis.md`)
+4. How should I prepare for a lab test? (`lab_test_preparation.md`)
+5. What services does the clinic offer? (`services.md`)
+6. What should I bring when visiting the clinic for the first time? (`appointments_and_visits.md`)
+
+## Questions Requiring Two Documents
+
+7. What time does the clinic open on Saturday, and how can I book an appointment? (`opening_hours.md` + `appointments_and_visits.md`)
+8. What services does the clinic offer, and how should I prepare for a lab test? (`services.md` + `lab_test_preparation.md`)
+
+## Questions Not Answerable from the Documents
+
+9. What is the clinic's email address?
+10. How much does a consultation cost without insurance?

@@ -1,0 +1,13 @@
+## Lab 05 Notes**
+
+## **What this assistant must never store**
+
+1. **Diagnoses or medical conditions:** These are sensitive health information and should not be stored without explicit consent, in line with Ghana’s Data Protection Act, 2012 (Act 843).
+2. **NHIS numbers or national identification numbers:** These are unique personal identifiers that could be misused for identity theft.
+3. **Personal contact details:** Phone numbers and home addresses should not be stored because they are personal information that could be exposed to unauthorised people.
+
+## **Why**
+
+Ghana’s Data Protection Act, 2012 (Act 843) requires personal data to be collected for a clear purpose, kept secure, and handled with appropriate consent. Storing diagnoses, identification numbers, or contact details in a simple memory file creates privacy and security risks, especially when the file is unencrypted and accessible to anyone with access to the repository.
+
+**Note:** It is more accurate to describe this as a potential data protection risk rather than automatically stating that storing the information violates Act 843. The circumstances and how the data is collected, stored, and protected matter.
